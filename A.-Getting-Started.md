@@ -1,6 +1,4 @@
-# CU BANK Project
-Code: https://github.com/tinnakrit/cubank
-### ขั้นตอนการติดตั้งโปรแกรม
+# ขั้นตอนการติดตั้งโปรแกรม
 1. ติดตั้ง Visual Studio Code [(download)](https://code.visualstudio.com/)
 2. ติดตั้ง Docker Desktop [(download)](https://www.docker.com/products/docker-desktop)
 3. เรียกโปรแกรม Docker Desktop จากนั้นเปิดหน้า **Dev Environments**
