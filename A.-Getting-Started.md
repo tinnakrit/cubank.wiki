@@ -20,3 +20,5 @@
 ![Tutorial Step 11](https://drive.google.com/uc?id=1lSdrI3l9iIjZGg-EHwEF_UrthsB1yoWV)
 12. เปิด http://localhost:3000 ใน Browser
 ![Tutorial Step 12](https://drive.google.com/uc?id=1_4nrZwfZavB7ENvYhGjPNOSI8w3uDpIE)
+
+# การเชื่อมต่อฐานข้อมูล
