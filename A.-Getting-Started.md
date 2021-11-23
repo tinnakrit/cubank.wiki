@@ -19,6 +19,6 @@
 11. พิมพ์คำสั่ง `service apache2 start` ใน Terminal เพื่อสั่ง Run โปรแกรม
 ![Tutorial Step 11](https://drive.google.com/uc?id=1lSdrI3l9iIjZGg-EHwEF_UrthsB1yoWV)
 12. เปิด http://localhost:3000 ใน Browser
-![Tutorial Step 12](https://drive.google.com/uc?id=1_4nrZwfZavB7ENvYhGjPNOSI8w3uDpIE)
+![Tutorial Step 12](https://drive.google.com/uc?id=1Kik-ak209T7o-f48RoyxbQK4u6YUzmXd)
 
 # การเชื่อมต่อฐานข้อมูล
