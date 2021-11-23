@@ -22,3 +22,8 @@
 ![Tutorial Step 12](https://drive.google.com/uc?id=1Kik-ak209T7o-f48RoyxbQK4u6YUzmXd)
 
 # การเชื่อมต่อฐานข้อมูล
+
+```sql
+CREATE TABLE `integration`.`ACCOUNT` ( `no` CHAR(10) NOT NULL , `pin` CHAR(4) NOT NULL , `name` CHAR(50) NOT NULL , `balance` INT NOT NULL DEFAULT '0' , `waterCharge` INT NOT NULL DEFAULT '0' , `electricCharge` INT NOT NULL DEFAULT '0' , `phoneCharge` INT NOT NULL DEFAULT '0' , UNIQUE `account no` (`no`)) ENGINE = InnoDB;
+INSERT INTO `ACCOUNT` (`no`, `pin`, `name`, `balance`, `waterCharge`, `electricCharge`, `phoneCharge`) VALUES ('1234567890', '1234', 'Tester', '0', '0', '0', '0');
+```
