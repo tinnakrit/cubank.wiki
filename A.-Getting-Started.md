@@ -15,14 +15,13 @@
 9. กด OPEN IN VSCODE ที่ Container cubank เพื่อเปิดดู Source Code ของ Project
 ![Tutorial Step 9](https://user-images.githubusercontent.com/34805952/164049609-d2995a39-8abe-4105-86a7-b4f33bb72754.png)
 10. คลิกขวา เลือก Open in Integrated Terminal
-![Tutorial Step 10](https://drive.google.com/uc?id=1kqofyIRxCrwMSNEgHnOcqUs5cuMkcLIL)
+![Tutorial Step 10](https://user-images.githubusercontent.com/34805952/164049952-1e497b82-8a4b-4504-bd53-379b7e689184.png)
 11. พิมพ์คำสั่ง `service apache2 start` ใน Terminal เพื่อสั่ง Run โปรแกรม
-![Tutorial Step 11](https://drive.google.com/uc?id=1lSdrI3l9iIjZGg-EHwEF_UrthsB1yoWV)
+![Tutorial Step 11](https://user-images.githubusercontent.com/34805952/164050066-0fab6e89-309c-42ac-af69-9325e942e821.png)
 12. เปิด http://localhost:3000 ใน Browser
-![Tutorial Step 12](https://drive.google.com/uc?id=1Kik-ak209T7o-f48RoyxbQK4u6YUzmXd)
+![Tutorial Step 12](https://user-images.githubusercontent.com/34805952/164050168-f0691a9c-3480-4672-b903-e47e42fff500.png)
 
 # การเชื่อมต่อฐานข้อมูล
-
 ```sql
 CREATE TABLE `integration`.`ACCOUNT` ( `no` CHAR(10) NOT NULL , `pin` CHAR(4) NOT NULL , `name` CHAR(50) NOT NULL , `balance` INT NOT NULL DEFAULT '0' , `waterCharge` INT NOT NULL DEFAULT '0' , `electricCharge` INT NOT NULL DEFAULT '0' , `phoneCharge` INT NOT NULL DEFAULT '0' , UNIQUE `account no` (`no`)) ENGINE = InnoDB;
 INSERT INTO `ACCOUNT` (`no`, `pin`, `name`, `balance`, `waterCharge`, `electricCharge`, `phoneCharge`) VALUES ('1234567890', '1234', 'Tester', '0', '0', '0', '0');
