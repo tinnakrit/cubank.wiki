@@ -2,12 +2,12 @@
 1. ติดตั้ง Visual Studio Code [(download)](https://code.visualstudio.com/)
 2. ติดตั้ง Docker Desktop [(download)](https://www.docker.com/products/docker-desktop)
 3. เรียกโปรแกรม Docker Desktop จากนั้นเปิดหน้า **Dev Environments**
-![Tutorial Step 3](https://user-images.githubusercontent.com/34805952/164030008-8643a782-0d70-48ac-9dd2-5d42f96f9fe2.png)
+![Tutorial Step 3](https://user-images.githubusercontent.com/34805952/164030395-1e4a76fa-5d08-4c01-aec8-1163a22f728a.png)
 4. กดปุ่ม Create Environment จากนั้นกดปุ่ม Get Started
-![Tutorial Step 4](https://drive.google.com/uc?id=1iwxUIXrhd25ebzVjXjaKxP0X06y6-zcZ)
+![Tutorial Step 4](https://user-images.githubusercontent.com/34805952/164030543-2a3cd4f5-a533-4e6d-ac62-8a78b8f8c116.png)
 5. ในส่วน Choose source ให้เลือกข้อ Existing Git Repo
 6. ในส่วน Enter the Git Repository ให้กรอก https://github.com/tinnakrit/cubank จากนั้นกด Continue
-![Tutorial Step 5-6](https://drive.google.com/uc?id=12p9_08oLdGf34RC7etWqzP5FkOc4nVZd)
+![Tutorial Step 5-6](https://user-images.githubusercontent.com/34805952/164030717-f604ee33-66ed-4ea6-9abc-75647e0965cc.png)
 7. Docker Desktop จะทำการสร้าง Container ติดตั้งโปรแกรมที่จำเป็น รวมถึง Pull source code มาจาก Repository เมื่อขั้นตอนเสร็จสิ้น ให้กด Continue
 ![Tutorial Step 7](https://drive.google.com/uc?id=1Sw5Gz5_haCfaQU57-E_VBsRDogXSjTMU)
 8. Docker Desktop จะสร้าง Container ทั้งหมด 3 Instance คือ database (mariadb) phpmyadmin และโปรแกรม CU BANK จากนั้นให้กด Done
