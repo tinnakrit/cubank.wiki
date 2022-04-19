@@ -9,11 +9,11 @@
 6. ในส่วน Enter the Git Repository ให้กรอก https://github.com/tinnakrit/cubank จากนั้นกด Continue
 ![Tutorial Step 5-6](https://user-images.githubusercontent.com/34805952/164030717-f604ee33-66ed-4ea6-9abc-75647e0965cc.png)
 7. Docker Desktop จะทำการสร้าง Container ติดตั้งโปรแกรมที่จำเป็น รวมถึง Pull source code มาจาก Repository เมื่อขั้นตอนเสร็จสิ้น ให้กด Continue
-![Tutorial Step 7](https://drive.google.com/uc?id=1Sw5Gz5_haCfaQU57-E_VBsRDogXSjTMU)
+![Tutorial Step 7](https://user-images.githubusercontent.com/34805952/164049328-ea8d78b2-f152-401c-ad02-76e87144742c.png)
 8. Docker Desktop จะสร้าง Container ทั้งหมด 3 Instance คือ database (mariadb) phpmyadmin และโปรแกรม CU BANK จากนั้นให้กด Done
-![Tutorial Step 8](https://drive.google.com/uc?id=1reWpJkn47ZJXa2USOPOQZpRDjKQ34Dzd)
+![Tutorial Step 8](https://user-images.githubusercontent.com/34805952/164049514-0453fa3c-0aab-4975-8eb0-afb295a09caf.png)
 9. กด OPEN IN VSCODE ที่ Container cubank เพื่อเปิดดู Source Code ของ Project
-![Tutorial Step 9](https://drive.google.com/uc?id=1C292ReG589FvJtS1W6OvSybJbgjBiter)
+![Tutorial Step 9](https://user-images.githubusercontent.com/34805952/164049609-d2995a39-8abe-4105-86a7-b4f33bb72754.png)
 10. คลิกขวา เลือก Open in Integrated Terminal
 ![Tutorial Step 10](https://drive.google.com/uc?id=1kqofyIRxCrwMSNEgHnOcqUs5cuMkcLIL)
 11. พิมพ์คำสั่ง `service apache2 start` ใน Terminal เพื่อสั่ง Run โปรแกรม
