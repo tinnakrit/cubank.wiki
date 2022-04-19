@@ -2,7 +2,7 @@
 1. ติดตั้ง Visual Studio Code [(download)](https://code.visualstudio.com/)
 2. ติดตั้ง Docker Desktop [(download)](https://www.docker.com/products/docker-desktop)
 3. เรียกโปรแกรม Docker Desktop จากนั้นเปิดหน้า **Dev Environments**
-![Tutorial Step 3](https://drive.google.com/uc?id=1m9VsfCx_x-QuqQzCliZGe-lH4umJmj2f)
+![Tutorial Step 3](https://user-images.githubusercontent.com/34805952/164030008-8643a782-0d70-48ac-9dd2-5d42f96f9fe2.png)
 4. กดปุ่ม Create Environment จากนั้นกดปุ่ม Get Started
 ![Tutorial Step 4](https://drive.google.com/uc?id=1iwxUIXrhd25ebzVjXjaKxP0X06y6-zcZ)
 5. ในส่วน Choose source ให้เลือกข้อ Existing Git Repo
